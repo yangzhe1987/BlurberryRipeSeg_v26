@@ -1,0 +1,6 @@
+train: E:\MyCVProgram\3SegProgram\BlurberryRipeSeg_v26\datasets\train/images
+val: E:\MyCVProgram\3SegProgram\BlurberryRipeSeg_v26\datasets\valid/images
+test: E:\MyCVProgram\3SegProgram\BlurberryRipeSeg_v26\datasets\test/images
+
+nc: 4
+names: ['immature', 'mature', 'overmature', 'semi-mature']
